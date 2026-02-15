@@ -5,7 +5,6 @@ def test_get_existing_book():
     repo = BookRepository()
     book = repo.get_book(1)
 
-    assert book is not None
     assert book.id == 1
     assert book.title == "Ksiazka 1"
     assert book.author == "Autor 1"
